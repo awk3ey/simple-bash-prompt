@@ -1,0 +1,5 @@
+# Settings for the two-line prompt.
+
+[prompt]
+time_format = "24h"
+show_git = true
