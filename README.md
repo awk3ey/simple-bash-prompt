@@ -8,3 +8,5 @@ Copy `.bashrc` and `prompt.sh` into place, then source the entry file:
 ```bash
 . ./.bashrc
 ```
+
+Defaults live in `config.toml`; set `SIMPLE_PROMPT_CONFIG` to use another file.
