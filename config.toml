@@ -3,3 +3,5 @@
 [prompt]
 time_format = "24h"
 show_git = true
+separator = "::"
+accent = "cyan"
